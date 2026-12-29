@@ -2,8 +2,8 @@
 
 Versão de teste para Windows 10 ou 11 (64 bits). Não precisa instalar nada.
 
-1. Baixe **ChronoFantasy-teste-2026-12-27.zip**, na [página de versões](https://github.com/SrLoula/chrono-fantasy-teste/releases), em *Assets*. Os arquivos "Source code" não são o jogo.
-2. Extraia o zip inteiro para uma pasta.
+1. Baixe **ChronoFantasy-teste-2026-12-29.zip**, na [página de versões](https://github.com/SrLoula/chrono-fantasy-teste/releases), em *Assets*. Os arquivos "Source code" não são o jogo.
+2. Extraia o zip inteiro para uma pasta nova.
 3. Dê dois cliques em `ChronoFantasy.exe`.
 
 Funciona com teclado e mouse ou controle (Xbox, 8BitDo e parecidos). Os comandos e o que fazer se ficar lento estão no `LEIA-ME.txt`.
